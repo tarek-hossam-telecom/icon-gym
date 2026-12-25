@@ -296,9 +296,20 @@ footer{background:#040605;border-top:1px solid var(--line2);padding:38px 0 30px}
   .strip .cell:nth-child(odd){border-inline-start:1px solid var(--line2)}
   .strip .cell:first-child{border-inline-start:0}
   .classes{grid-template-columns:repeat(2,1fr)}
-  #plans .plans{grid-template-columns:1fr;max-width:760px;margin-inline:auto}
-  #plans .svc{max-width:760px;margin-inline:auto}
-  #plans .note{max-width:760px;margin-inline:auto;margin-top:16px}
+  #plans .plans{grid-template-columns:1fr;max-width:720px;margin-inline:auto}
+  #plans .svc{max-width:720px;margin-inline:auto}
+  #plans .note{max-width:720px;margin-inline:auto;margin-top:16px}
+  .orow{display:flex;align-items:center;gap:18px;padding:15px 22px}
+  .orow .dur{flex:0 0 auto;min-width:140px}
+  .orow .meta{flex:1 1 auto;margin-top:0;justify-content:flex-start;flex-wrap:nowrap}
+  .orow .pr{margin-inline-start:auto;min-width:110px;text-align:end}
+  .orow .pr.askprice{font-size:12px;font-weight:700;color:var(--muted);min-width:130px}
+  .offer-head{padding:18px 22px}
+  .offer-note{padding:14px 22px}
+  .svc-row{padding:15px 22px;gap:24px}
+  .svc-row .nm{flex:1}
+  .svc-row .pr{min-width:150px;text-align:end}
+  .svc-head{padding:18px 22px}
   .event{grid-template-columns:1.05fr 1fr}
   .event img{height:100%}
   .place-grid{grid-template-columns:1.15fr .85fr}
@@ -455,18 +466,22 @@ footer{background:#040605;border-top:1px solid var(--line2);padding:38px 0 30px}
           <div class="orow">
             <div class="dur">شهر واحد<small>1 Month</small></div>
                         <div class="meta"><span>2 جلسات سبا</span><span>مفيش تقسيط</span></div>
+            <div class="pr askprice">السعر على واتساب</div>
           </div>
           <div class="orow">
             <div class="dur">3 شهور<small>3 Months</small></div>
                         <div class="meta"><span>5 جلسات سبا</span><span>تقسيط: 3 أسابيع</span></div>
+            <div class="pr askprice">السعر على واتساب</div>
           </div>
           <div class="orow">
             <div class="dur">6 شهور<small>6 Months</small></div>
                         <div class="meta"><span>10 جلسات سبا</span><span>تقسيط: شهر</span></div>
+            <div class="pr askprice">السعر على واتساب</div>
           </div>
           <div class="orow">
             <div class="dur">سنة<small>Annual</small></div>
                         <div class="meta"><span>30 جلسة سبا</span><span>تقسيط: شهرين</span></div>
+            <div class="pr askprice">السعر على واتساب</div>
           </div>
           <div class="offer-note">سعر الباقة دي مش معلن على البوستر — <a href="https://wa.me/201044814150?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B3%D8%B9%D8%B1%20%D8%A8%D8%A7%D9%82%D8%A9%20SPA%20PLAN" target="_blank" rel="noopener">اسأل على واتساب</a>.</div>
         </article>
